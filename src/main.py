@@ -277,7 +277,7 @@ def choose_scope(update_result=None, app_update_result=None, deco_update_result=
             startup_cards_pending = False
         elif feedback_result is not None:
             print_startup_cards(None, None, None, feedback_result)
-        print(f"{HIGHLIGHT}11월 5일 신규 데코(언약식) 업데이트 완료 !. 오류 제보 환영합니다 ! {RESET}")
+        print(f"{HIGHLIGHT}12월 17일 시즌3 룬 / 마도저항 장비 업데이트 완료!\n시즌 3에도 행복 모비노기 해요~{RESET}")
         print()
         print("검색할 그룹을 선택하세요.\n\n초성 검색,영문검색을 지원합니다!\n  ex) ㅇㄷㅎㅂ > 아득한빛\n  ex) dkemr > 아득")
         print()
@@ -1777,7 +1777,7 @@ def print_recipe_results(conn, keyword: str, scope_label: str, usage_page: int =
 
 
 def print_resist_results(conn, keyword: str, scope_label: str, usage_page: int = 0):
-    direct_rows = search_resist_entries_by_name(conn, keyword, 20)
+    direct_rows = search_resist_entries_by_name(conn, keyword, None)
     direct_ids = {row["id"] for row in direct_rows}
     usage_rows = [
         row
